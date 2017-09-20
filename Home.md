@@ -1,6 +1,6 @@
 ## PROYECTO COLOBARATIVO MIW-UPM
 ***
-[Descripción Tareas](www.google.com)  
-[Pautas a Seguir](www.google.com)  
+[Descripción Tareas..](..wiki/Descripción-de-Tareas)  
+[Pautas a Seguir..](..wiki/Pautas-a-seguir)  
 
 
