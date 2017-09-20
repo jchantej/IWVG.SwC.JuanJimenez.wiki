@@ -1,5 +1,6 @@
 ## Amplicaciones que se le deben realizar al proyecto:
 ***
+**# FASE 1**
 ### **1. Clase Point: Método encontrar la distancia**  
 Crear un método el cual permita encontrar la distancia entre dos puntos dadas sus coordenas: P1(x1,y1) y P2(x2,y2), dicho valor debe ser retornado.
 La formula que se debe emplear para conseguir este objetivo es:
@@ -18,6 +19,24 @@ Para que la práctica se realice con éxito tener en cuenta las siguientes [paut
 ### **3.Clase DecimalCollection: Encontrar Mayor**  
 >Ejemplo: 2.3 | 3.7 | 1.2 ... MAYOR = 3.7
 Crear un método el cual permita encontrar el mayor de los elementos de la colección de decimales.  
+  
+Adicional a esto se deben realizar las pruebas unitarias respectivas.  
+Para que la práctica se realice con éxito tener en cuenta las siguientes [pautas](../wiki/Pautas-a-seguir)  
+***
+***
+**# FASE 2**
+### **4. Clase Fraction: Verficar Fraccion Propia**  
+Crear un método el cual permita saber si la fraccion es Propia, una fracción es propia cuando el numerado es mayor que el denominador.  
+
+>Ejememplo: 3/7 es PROPIA
+  
+Adicional a esto se deben realizar las pruebas unitarias respectivas.  
+Para que la práctica se realice con éxito tener en cuenta las siguientes [pautas](../wiki/Pautas-a-seguir)  
+***
+### **5. Clase Fraction: Verficar Fraccion Propia**  
+Crear un método el cual permita saber si la fraccion es Propia, una fracción es propia cuando el numerado es mayor que el denominador.  
+
+>Ejememplo: 3/7 es PROPIA
   
 Adicional a esto se deben realizar las pruebas unitarias respectivas.  
 Para que la práctica se realice con éxito tener en cuenta las siguientes [pautas](../wiki/Pautas-a-seguir)  
