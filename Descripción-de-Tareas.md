@@ -6,18 +6,18 @@ La formula que se debe emplear para conseguir este objetivo es:
 >![formula](http://www.matematicatuya.com/GRAFICAecuaciones/ImS1a1.png)
   
 Adicional a esto se deben realizar las pruebas unitarias respectivas.  
-Para que la práctica se realice con éxito tener en cuenta las siguientes [pautas](www.google.com)  
+Para que la práctica se realice con éxito tener en cuenta las siguientes [pautas](..wiki/wiki/Pautas-a-seguir)  
 ***
 **2. Clase User: Método para devolver mayúsculas**  
 Crear un método el cual permita convertir el nombre y apellido en MAYUSCULAS.  
   
 Adicional a esto se deben realizar las pruebas unitarias respectivas.  
-Para que la práctica se realice con éxito tener en cuenta las siguientes [pautas](www.google.com)  
+Para que la práctica se realice con éxito tener en cuenta las siguientes [pautas](..wiki/wiki/Pautas-a-seguir)  
 ***
 **3. Clase DecimalCollection: Sumar elementos**  
 Crear un método el cual permita retornar la suma los elementos de la colección de decimales.  
   >Ejemplo JUAN JIMENEZ
   
 Adicional a esto se deben realizar las pruebas unitarias respectivas.  
-Para que la práctica se realice con éxito tener en cuenta las siguientes [pautas](www.google.com)  
+Para que la práctica se realice con éxito tener en cuenta las siguientes [pautas](..wiki/wiki/Pautas-a-seguir)  
 ***
