@@ -26,17 +26,26 @@ Para que la práctica se realice con éxito tener en cuenta las siguientes [paut
 ***
 **# FASE 2**
 ### **4. Clase Fraction: Verficar Fraccion Propia**  
-Crear un método el cual permita saber si la fraccion es Propia, una fracción es propia cuando el numerado es mayor que el denominador.  
+Crear un método el cual permita saber si la fracción es Propia, una fracción es propia cuando el numerado es mayor que el denominador.  
 
->Ejememplo: 3/7 es PROPIA
+>Ejememplo: 3/7 es PROPIA  
   
 Adicional a esto se deben realizar las pruebas unitarias respectivas.  
 Para que la práctica se realice con éxito tener en cuenta las siguientes [pautas](../wiki/Pautas-a-seguir)  
 ***
-### **5. Clase Fraction: Verficar Fraccion Propia**  
-Crear un método el cual permita saber si la fraccion es Propia, una fracción es propia cuando el numerado es mayor que el denominador.  
+### **5. Clase Fraction: Suma de Dos Fraciones**  
+Crear un método el cual permita calcular la suma de dos fracciones.
 
->Ejememplo: 3/7 es PROPIA
+>Ejememplo: 1/2 + 1/2 = 0.5
+  
+Adicional a esto se deben realizar las pruebas unitarias respectivas.  
+Para que la práctica se realice con éxito tener en cuenta las siguientes [pautas](../wiki/Pautas-a-seguir)  
+***
+
+### **6. Clase Fraction: Multiplicar Dos Fraciones**  
+Crear un método el cual permita multiplicar dos fracciones.
+
+>Ejememplo: 1/2 * 1/2 = 0.25
   
 Adicional a esto se deben realizar las pruebas unitarias respectivas.  
 Para que la práctica se realice con éxito tener en cuenta las siguientes [pautas](../wiki/Pautas-a-seguir)  
