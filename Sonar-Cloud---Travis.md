@@ -1,1 +1,0 @@
-*  El Issue tiene como fin dar solucion por parte del Arquitecto a las eventualidades generadas por SONARCLOUD y TRAVIS
