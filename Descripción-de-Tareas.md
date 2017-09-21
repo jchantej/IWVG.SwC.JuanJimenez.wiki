@@ -36,7 +36,7 @@ Para que la práctica se realice con éxito tener en cuenta las siguientes [paut
 ### **5. Clase Fraction: Suma de Dos Fraciones**  
 Crear un método el cual permita calcular la suma de dos fracciones.
 
->Ejememplo: 1/2 + 1/2 = 0.5
+>Ejemplo: 1/2 + 1/2 = 0.5
   
 Adicional a esto se deben realizar las pruebas unitarias respectivas.  
 Para que la práctica se realice con éxito tener en cuenta las siguientes [pautas](../wiki/Pautas-a-seguir)  
