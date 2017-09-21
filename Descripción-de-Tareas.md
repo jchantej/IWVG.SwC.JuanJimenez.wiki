@@ -26,9 +26,9 @@ Para que la práctica se realice con éxito tener en cuenta las siguientes [paut
 ***
 **# FASE 2**
 ### **4. Clase Fraction: Verficar Fraccion Propia**  
-Crear un método el cual permita saber si la fracción es Propia, una fracción es propia cuando el numerado es mayor que el denominador.  
+Crear un método el cual permita saber si la fracción es Propia, una fracción es propia cuando el denominador es mayor que el numerador.  
 
->Ejememplo: 3/7 es PROPIA  
+>Ejememplo: 7/3 es PROPIA  
   
 Adicional a esto se deben realizar las pruebas unitarias respectivas.  
 Para que la práctica se realice con éxito tener en cuenta las siguientes [pautas](../wiki/Pautas-a-seguir)  
