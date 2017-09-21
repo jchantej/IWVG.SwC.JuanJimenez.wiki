@@ -16,9 +16,9 @@ Crear un método el cual permita convertir el nombre y apellido en MAYUSCULAS.
 Adicional a esto se deben realizar las pruebas unitarias respectivas.  
 Para que la práctica se realice con éxito tener en cuenta las siguientes [pautas](../wiki/Pautas-a-seguir)  
 ***
-### **3.Clase DecimalCollection: Encontrar Mayor**  
+### **3.Clase DecimalCollection: Encontrar Menor**  
 >Ejemplo: 2.3 | 3.7 | 1.2 ... MAYOR = 3.7
-Crear un método el cual permita encontrar el mayor de los elementos de la colección de decimales.  
+Crear un método el cual permita encontrar el menor de los elementos de la colección de decimales.  
   
 Adicional a esto se deben realizar las pruebas unitarias respectivas.  
 Para que la práctica se realice con éxito tener en cuenta las siguientes [pautas](../wiki/Pautas-a-seguir)  
